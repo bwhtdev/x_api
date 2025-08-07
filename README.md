@@ -7,4 +7,3 @@
 
 ### Start api server
 Run `./run.sh`.
-# x_api
